@@ -1,0 +1,194 @@
+body{
+    font-family: 'Poppins', sans-serif;
+    /* Fundo degradê escuro (Azul Escuro Profundo para Preto) */
+    background: linear-gradient(135deg, #9cb8e4 0%, #000000 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    padding: 0;
+}
+
+.container-login{
+    /* Container de login claro (Branco Suave/Off-White) */
+    background-color: #F8F9FA; 
+    padding: 50px 40px;
+    border-radius: 20px; /* Borda mais arredondada */
+    
+    /* Neumorfismo: Sombra Interna Suave */
+    box-shadow: 
+        10px 10px 20px rgba(0, 0, 0, 0.4), /* Sombra escura (baixo/direita) */
+        -5px -5px 10px rgba(255, 255, 255, 0.8); /* Sombra clara (cima/esquerda) */
+    
+    width: 90%;
+    max-width: 450px;
+    margin: 150px auto 40px auto;
+    box-sizing: border-box;
+}
+
+h2{
+    text-align: center;
+    /* Cor do texto do título dentro do container (Preto) */
+    color: #212529; 
+    margin-bottom: 40px;
+    font-size: 2.2rem; /* Levemente maior */
+    font-weight: 700; /* Levemente mais ousado */
+    letter-spacing: 2px; /* Espaçamento para estilo moderno */
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 25px; /* Espaçamento aumentado */
+}
+
+input[type="email"],
+input[type="password"]{
+    width: 100%;
+    padding: 16px 20px; /* Padding aumentado */
+    
+    /* Estilo de input com relevo afundado */
+    border: none;
+    background: #e0e0e0; /* Fundo mais claro que o anterior */
+    
+    color: #212529; /* Cor do texto escuro no input claro */
+    border-radius: 15px; /* Mais arredondado */
+    font-size: 1.05rem;
+    
+    /* Sombra para efeito afundado (Invertido) */
+    box-shadow: 
+        inset 5px 5px 10px #c4c4c4, /* Sombra escura interna */
+        inset -5px -5px 10px #ffffff; /* Sombra clara interna */
+    
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+input[type="email"]::placeholder,
+input[type="password"]::placeholder {
+    color: #6c757d; /* Cor do placeholder mais suave */
+}
+
+
+input[type="email"]:focus,
+input[type="password"]:focus{
+    outline: none;
+    /* Manter a borda vermelha de foco para usabilidade, mas fina */
+    border: 1px solid #E53935; 
+    background: #ffffff; /* Fundo mais claro ao focar */
+}
+
+input[type="submit"]{
+    /* Cor de destaque para o botão (Vermelho/Coral do Menu) */
+    background-color: #E53935; 
+    color: #fff;
+    border: none;
+    padding: 18px; /* Padding aumentado */
+    border-radius: 25px; /* Mais arredondado (estilo "pílula") */
+    font-size: 1.15rem;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 20px; /* Margem aumentada */
+    
+    /* Sombra para efeito de botão em relevo */
+    box-shadow: 
+        8px 8px 15px rgba(229, 57, 53, 0.4), 
+        -5px -5px 10px rgba(255, 255, 255, 0.1); 
+        
+    transition: all 0.2s ease;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+input[type="submit"]:hover{
+    /* Efeito sutil de 'pressionar' ao passar o mouse */
+    background-color: #D32F2F; 
+    box-shadow: 
+        4px 4px 8px rgba(229, 57, 53, 0.6), /* Sombra menor */
+        -2px -2px 5px rgba(255, 255, 255, 0.1); 
+    transform: translateY(1px); /* Move levemente para baixo */
+}
+
+p{
+    text-align: center;
+    margin-top: 30px; 
+    /* Cor do texto para "Não tem conta?" (Cinza Escuro) */
+    color: #495057; 
+    font-size: 1rem;
+}
+
+p a{
+    /* Cor do link "Cadastre-se aqui" (Vermelho/Coral do Menu) */
+    color: #E53935; 
+    font-weight: 700;
+    text-decoration: none;
+}
+
+p a:hover{
+    text-decoration: underline;
+}
+
+/* Cores para Mensagem de Sucesso (Estilo Clean) */
+.msg-sucesso{
+    background-color: #D4EDDA; 
+    border: 1px solid #C3E6CB;
+    color: #155724; 
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 25px;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* Cores para Mensagem de Erro (Estilo Clean) */
+.msg-erro{
+    background-color: #F8D7DA; 
+    border: 1px solid #F5C6CB;
+    color: #721C24; 
+    padding: 15px;
+    border-radius: 10px;
+    margin-top: 25px;
+    text-align: center;
+    font-weight: 600;
+}
+
+/* --- Responsividade (Mantida) --- */
+@media screen and (max-width: 768px) {
+    .container-login{
+        padding: 40px 30px;
+        margin: 120px 15px 20px 15px;
+        max-width: 100%;
+        border-radius: 15px; 
+    }
+
+    h2{
+        font-size: 2rem;
+        margin-bottom: 30px;
+    }
+
+    input[type="email"],
+    input[type="password"]{
+        padding: 14px 18px;
+        font-size: 1rem;
+    }
+
+    input[type="submit"]{
+        padding: 16px;
+        font-size: 1.1rem;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    .container-login{
+        padding: 30px 20px;
+        margin: 100px 10px 15px 10px;
+    }
+
+    h2{
+        font-size: 1.8rem;
+    }
+
+    form{
+        gap: 20px;
+    }
+}

@@ -1,0 +1,161 @@
+/* Container Principal */
+.footer-moderno {
+    /* 1. MUDANÇA PRINCIPAL: Fundo Preto */
+    background-color: #121212; /* Fundo muito escuro/preto */
+    /* 2. COR GERAL: Texto Branco */
+    color: #f8f8f8; /* Texto muito claro/quase branco */
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    padding: 60px 20px 0 20px;
+}
+
+/* Seção Superior - Layout Flex */
+.footer-secao-superior {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 40px;
+}
+
+/* Coluna de Informações (Logo/Social) */
+.col-info {
+    flex-basis: 250px;
+    margin-right: 30px;
+}
+
+.logo-rodape-moderno {
+    max-width: 130px;
+    height: auto;
+    margin-bottom: 10px;
+    /* NOTA: Sua logo precisará ser clara ou ter borda para se destacar no fundo preto. */
+}
+
+.slogan-moderno {
+    font-size: 0.9em;
+    /* Cor clara para o slogan */
+    color: #b0b0b0; 
+    margin-bottom: 25px;
+}
+
+/* Coluna de Links */
+.col-links {
+    display: flex;
+    gap: 40px;
+    flex-basis: 350px;
+}
+
+.links-grupo h4 {
+    /* Cor clara para os Títulos */
+    color: #ffffff; 
+    font-size: 1em;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.links-grupo ul {
+    list-style: none;
+    padding: 0;
+}
+
+.links-grupo li {
+    margin-bottom: 8px;
+}
+
+.links-grupo a {
+    /* Cor clara para os Links (Padrão) */
+    color: #f8f8f8; 
+    text-decoration: none;
+    font-size: 0.9em;
+    transition: color 0.2s;
+}
+
+.links-grupo a:hover {
+    /* Cor de destaque (Azul) no hover - mantida */
+    color: #007bff; 
+}
+
+/* Coluna de Chamada para Ação (CTA) */
+.col-cta {
+    flex-basis: 300px;
+    /* Fundo escuro para a área CTA, mantendo o contraste com o fundo principal */
+    background-color: #1e1e1e; 
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+.col-cta h4 {
+    /* Cor primária (Azul) - mantida */
+    color: #007bff; 
+    font-size: 1.1em;
+    margin-bottom: 10px;
+}
+
+.btn-cta-rodape {
+    display: inline-block;
+    background-color: #007bff;
+    /* Cor do texto do botão */
+    color: white; 
+    padding: 10px 20px;
+    margin-top: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.btn-cta-rodape:hover {
+    background-color: #0056b3;
+}
+
+.telefone-rodape {
+    font-size: 0.9em;
+    margin-top: 15px;
+    /* Cor clara para o telefone */
+    color: #b0b0b0; 
+}
+
+/* Redes Sociais Modernas */
+.redes-sociais-modernas a {
+    font-size: 1.5em;
+    /* Cor clara para os Ícones (Padrão) */
+    color: #f8f8f8; 
+    margin-right: 15px;
+    transition: color 0.2s;
+}
+
+.redes-sociais-modernas a:hover {
+    /* Cor de destaque (Azul) no hover - mantida */
+    color: #007bff; 
+}
+
+/* Seção Inferior - Direitos Autorais */
+.footer-secao-inferior {
+    /* Manteve a faixa mais escura, agora usando um cinza profundo */
+    background-color: #000000; 
+    /* Texto claro */
+    color: #888888; 
+    text-align: center;
+    padding: 15px 20px;
+    font-size: 0.8em;
+    margin-top: 40px;
+}
+
+/* Responsividade (Mantida) */
+@media (max-width: 992px) {
+    .footer-secao-superior {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .col-info, .col-links, .col-cta {
+        flex-basis: 100%;
+        margin: 15px 0;
+        text-align: center;
+    }
+    .col-links {
+        justify-content: space-around;
+        gap: 20px;
+    }
+}
